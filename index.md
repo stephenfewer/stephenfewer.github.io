@@ -8,7 +8,7 @@ Stephen Fewer
 Summary
 -------
 
-I have spent over 25 years finding and exploiting vulnerabilities in software — from [smashing stacks in Netscape Navigator back in 1999](https://www.exploit-db.com/exploits/19692) to exploiting  [PostgreSQL](https://www.rapid7.com/blog/post/2025/02/13/cve-2025-1094-postgresql-psql-sql-injection-fixed/) in 2025 and [Microsoft SharePoint](https://www.rapid7.com/blog/post/ve-cve-2026-55040-microsoft-sharepoint-jwt-token-authentication-bypass-fixed/) in 2026. Along the way, I have discovered and disclosed 92 vulnerabilities across products from Microsoft, Adobe, Cisco, Oracle, JetBrains, Ivanti, Mozilla, and many others, and competed at [Pwn2Own](https://en.wikipedia.org/wiki/Pwn2Own) five times — with successful entries in 2011, 2021, and 2025, and unsuccessful attempts in 2024 and 2026.
+I have spent over 25 years finding and exploiting vulnerabilities in software — from [smashing stacks in Netscape Navigator back in 1999](https://www.exploit-db.com/exploits/19692) to exploiting  [PostgreSQL](https://www.rapid7.com/blog/post/2025/02/13/cve-2025-1094-postgresql-psql-sql-injection-fixed/) in 2025 and [Microsoft SharePoint](https://www.rapid7.com/blog/post/ve-cve-2026-55040-microsoft-sharepoint-jwt-token-authentication-bypass-fixed/) in 2026. Along the way, I have discovered and disclosed 93 vulnerabilities across products from Microsoft, Adobe, Cisco, Oracle, JetBrains, Ivanti, Mozilla, and many others, and competed at [Pwn2Own](https://en.wikipedia.org/wiki/Pwn2Own) five times — with successful entries in 2011, 2021, and 2025, and unsuccessful attempts in 2024 and 2026.
 
 Beyond vulnerability research, I build tools for the security community. I created [Reflective DLL Injection](https://github.com/stephenfewer/ReflectiveDLLInjection), a memory-only library injection technique now widely used across the security industry, and [Relyze](https://www.relyze.com/), an interactive platform for disassembly, decompilation, and binary diffing.
 
@@ -50,10 +50,11 @@ The following is a selection of publicly available software projects.
 
 Vulnerabilities
 ---------------
-The following 92 publicly disclosed vulnerabilities were discovered through original research.
+The following 93 publicly disclosed vulnerabilities were discovered through original research.
 
 |Date|CVE|Title|
 |-|-|-|
+|11 Aug 2026|CVE-2026-63520|[Microsoft SharePoint Remote Code Execution](https://www.rapid7.com/blog/post/etr-cve-2026-63520-microsoft-sharepoint-remote-code-execution-fixed/)|
 |14 July 2026|CVE-2026-55040|[Microsoft SharePoint JWT Token Authentication Bypass](https://www.rapid7.com/blog/post/ve-cve-2026-55040-microsoft-sharepoint-jwt-token-authentication-bypass-fixed/)|
 |01 June 2026|CVE-2026-0826|[Critical unauthenticated stack buffer overflow in HP Poly VVX and Trio VoIP Phones](https://www.rapid7.com/blog/post/ve-cve-2026-0826-critical-unauthenticated-stack-buffer-overflow-hp-poly-vvx-trio-voip-phones-fixed/)|
 |14 May 2026|CVE-2026-20182|[Critical authentication bypass in Cisco Catalyst SD-WAN Controller](https://www.rapid7.com/blog/post/ve-cve-2026-20182-critical-authentication-bypass-cisco-catalyst-sd-wan-controller-fixed/)|
