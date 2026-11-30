@@ -8,7 +8,7 @@ Stephen Fewer
 Summary
 -------
 
-I have spent over 25 years finding and exploiting vulnerabilities in software — from [smashing stacks in Netscape Navigator back in 1999](https://www.exploit-db.com/exploits/19692) to exploiting  [PostgreSQL](https://www.rapid7.com/blog/post/2025/02/13/cve-2025-1094-postgresql-psql-sql-injection-fixed/) in 2025 and [Microsoft SharePoint](https://www.rapid7.com/blog/post/ve-cve-2026-55040-microsoft-sharepoint-jwt-token-authentication-bypass-fixed/) in 2026. Along the way, I have discovered and disclosed 98 vulnerabilities across products from Microsoft, Adobe, Cisco, Oracle, JetBrains, Ivanti, Mozilla, F5, and many others, and competed at [Pwn2Own](https://en.wikipedia.org/wiki/Pwn2Own) five times — with successful entries in 2011, 2021, and 2025, and unsuccessful attempts in 2024 and 2026.
+I have spent over 25 years finding and exploiting vulnerabilities in software — from [smashing stacks in Netscape Navigator back in 1999](https://www.exploit-db.com/exploits/19692) to exploiting  [PostgreSQL](https://www.rapid7.com/blog/post/2025/02/13/cve-2025-1094-postgresql-psql-sql-injection-fixed/) in 2025 and [Microsoft SharePoint](https://www.rapid7.com/blog/post/ve-cve-2026-55040-microsoft-sharepoint-jwt-token-authentication-bypass-fixed/) in 2026. Along the way, I have discovered and disclosed 99 vulnerabilities across products from Microsoft, Adobe, Cisco, Oracle, JetBrains, Ivanti, Mozilla, F5, and many others, and competed at [Pwn2Own](https://en.wikipedia.org/wiki/Pwn2Own) five times — with successful entries in 2011, 2021, and 2025, and unsuccessful attempts in 2024 and 2026.
 
 Beyond vulnerability research, I build tools for the security community. I created [Reflective DLL Injection](https://github.com/stephenfewer/ReflectiveDLLInjection), a memory-only library injection technique now widely used across the security industry, and [Relyze](https://www.relyze.com/), an interactive platform for disassembly, decompilation, and binary diffing.
 
@@ -50,10 +50,11 @@ The following is a selection of publicly available software projects.
 
 Vulnerabilities
 ---------------
-The following 98 publicly disclosed vulnerabilities were discovered through original research.
+The following 99 publicly disclosed vulnerabilities were discovered through original research.
 
 |Date|CVE|Title|
 |-|-|-|
+|30 Nov 2026|CVE-2026-125958|[N-able N-central privilege escalation via unsigned upgrade packages](https://www.rapid7.com/blog/post/ve-cve-2026-125958-n-able-n-central-privilege-escalation-via-unsigned-upgrade-packages/)|
 |18 Nov 2026|CVE-2026-123007|[NGINX HTTP/2 Integer Underflow Remote Code Execution](https://www.rapid7.com/blog/post/ve-cve-2026-123007-critical-nginx-http-2-integer-underflow-leads-to-rce-fixed/)|
 |8 Sept 2026|CVE-2026-86207|[N-able N-central authentication bypass](https://www.rapid7.com/blog/post/ve-cve-2026-86206-cve-2026-86207-n-able-n-central-authentication-bypass-fixed/)|
 |8 Sept 2026|CVE-2026-86206|[N-able N-central access control bypass](https://www.rapid7.com/blog/post/ve-cve-2026-86206-cve-2026-86207-n-able-n-central-authentication-bypass-fixed/)|
